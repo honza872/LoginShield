@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LoginShield | Sign in</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header><a href="/">Login<span>Shield</span></a><span class="tag">Security lab</span></header>
+  <main class="login-layout">
+    <section class="intro">
+      <p class="eyebrow">ACCOUNT PROTECTION</p>
+      <h1>Secure access starts here.</h1>
+      <p>LoginShield monitors failed sign-in attempts, temporarily blocks suspicious activity, and keeps a record of security events.</p>
+      <div class="rule"><strong>3 failed attempts</strong><span>30-second temporary block within a 60-second attempt window</span></div>
+    </section>
+    <section class="panel">
+      <h2>Sign in</h2>
+      <p class="muted">Use your local demo account.</p>
+      {% if message %}<p class="alert" role="alert">{{ message }}</p>{% endif %}
+      <form method="post">
+        <input type="hidden" name="csrf" value="{{ csrf }}">
+        <label for="username">Username</label>
+        <input id="username" name="username" maxlength="64" autocomplete="username" required>
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" maxlength="128" autocomplete="current-password" required>
+        <button type="submit">Sign in</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

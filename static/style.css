@@ -1,0 +1,35 @@
+:root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101a28; color: #f2f5f8; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; }
+header { height: 72px; padding: 0 6%; border-bottom: 1px solid #314252; display: flex; justify-content: space-between; align-items: center; }
+header a { font-size: 23px; font-weight: 750; text-decoration: none; color: #f2f5f8; }
+header a span, .eyebrow { color: #5ad4b5; }
+.tag, .muted { color: #aabac8; }
+.tag { font-size: 14px; }
+.login-layout { max-width: 1040px; margin: 0 auto; padding: 84px 28px; display: grid; grid-template-columns: 1fr 380px; align-items: center; gap: 72px; }
+.eyebrow { font-size: 12px; letter-spacing: .13em; font-weight: 700; }
+h1 { font-size: clamp(34px, 5vw, 53px); line-height: 1.12; margin: 14px 0; letter-spacing: -.035em; }
+h2 { margin: 0 0 8px; font-size: 25px; }
+p { line-height: 1.65; }
+.intro > p:not(.eyebrow) { color: #b9c6d2; font-size: 17px; }
+.rule { border-left: 3px solid #5ad4b5; padding: 12px 16px; margin-top: 28px; }
+.rule strong, .rule span { display: block; }
+.rule span { color: #aabac8; font-size: 14px; margin-top: 5px; }
+.panel { padding: 30px; border: 1px solid #344758; background: #192737; border-radius: 12px; }
+.panel p { margin-top: 0; }
+label { display: block; margin: 20px 0 7px; font-size: 14px; font-weight: 600; }
+input:not([type=hidden]) { width: 100%; padding: 11px; border: 1px solid #52677b; border-radius: 7px; color: #fff; background: #101a28; font: inherit; }
+input:focus { outline: 2px solid #5ad4b5; outline-offset: 2px; }
+button { width: 100%; padding: 12px 18px; margin-top: 24px; border: 0; border-radius: 7px; background: #5ad4b5; color: #102a25; font: inherit; font-weight: 700; cursor: pointer; }
+button:hover { background: #8ce7cf; }
+button.secondary { margin: 0; background: transparent; color: #fff; border: 1px solid #52677b; font-size: 14px; }
+.alert { color: #ffd3ba; background: #493326; border-radius: 7px; padding: 12px; font-size: 14px; }
+.dashboard { max-width: 1000px; margin: auto; padding: 56px 28px; }
+.table-panel { margin-top: 28px; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 13px 9px; border-bottom: 1px solid #344758; }
+th { color: #aabac8; }
+.event { display: inline-block; font-size: 13px; font-weight: 600; }
+.event.success { color: #5ad4b5; }
+.event.warning { color: #ffc793; }
+@media (max-width: 760px) { .login-layout { grid-template-columns: 1fr; gap: 24px; padding: 40px 22px; } .panel { padding: 23px; } }
