@@ -80,6 +80,8 @@ docker run --rm myapp:v1 ls -a
 
 The first command builds the image and gives it the name `myapp:v1`. The second starts a temporary container, lists its files, and removes the container when the command ends. Check that `.env` is not in the list, then take a screenshot of the command and output. `.dockerignore` also excludes `.env` from the build context.
 
+The expected listing includes `app.py`, `requirements.txt`, `static`, and `templates`, along with `.` and `..`. It should not include `.env`.
+
 ### Show Kubernetes replicas and replacement
 
 After the local Kubernetes cluster is ready, apply the Deployment and Service as described above. Check that both Pods are ready:
